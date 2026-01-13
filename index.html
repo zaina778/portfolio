@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Zaina Qadan Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+<div class="content--canvas"></div>
+<nav id="navbar">
+    <ul>
+        <li><a href="#intro" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+
+    </ul>
+</nav>
+
+<section id="intro">
+    <h1 id="intro-text"></h1>
+
+<p>
+    I am a computer science student at George Mason University with an interest in frontend development. Click below to learn more about me.
+</p>
+    <a href="#about" class="scroll-button">⮟</a>
+</section>
+
+<section id="about" class="overlay-section">
+
+    <div class="about-container" >
+        <div class="about-photo">
+<img src="Assets/images/Screenshot 2025-09-26 154029.png" alt="Profile photo">
+        </div>
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>
+                Passionate about problem solving and continuous learning, I’m a computer science student with hands on experience in C++, Java, Python, HTML, CSS, and R. I enjoy combining creativity and logic to bring ideas to life, whether that’s through building web projects or exploring data driven insights. The variety of tools I’ve learned keeps me motivated and excited to grow as a developer.
+            </p>
+        </div>
+    </div>
+
+    <div class="about-buttons">
+        <a href="#portfolio" class="btn">Portfolio</a>
+        <a href="#contact" class="btn">Contact</a>
+    </div>
+</section>
+<section id="portfolio" class="overlay-section">
+    <h1>Projects</h1>
+
+    <div class="carousel">
+        <button class="carousel-btn prev" aria-label="Previous project">&#10094;</button>
+
+        <div class="carousel-track-container">
+            <div class="carousel-track">
+
+                <article class="project-card carousel-slide">
+                    <img src="Assets/images/img.png" alt="HR System screenshot" class="project-img">
+                    <h3>HR Management System</h3>
+                    <p>Angular frontend HR system with employee directory, scheduling, profile settings, and dashboard analytics.</p>
+
+                    <div class="project-tags">
+                        <span>Angular</span><span>TypeScript</span><span>SCSS</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a class="btn" href="https://github.com/zaina778/HRSystem" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </article>
+
+
+                <article class="project-card carousel-slide">
+                    <img src="Assets/images/img_4.png" alt="Portfolio screenshot" class="project-img">
+                    <h3>Currently under construction</h3>
+                    <p>Check back later to see what I'm working on!</p>
+
+                    <div class="project-tags">
+                        <span>HTML</span><span>SCSS</span><span>JavaScript</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a class="btn" href="YOUR_GITHUB_LINK_HERE" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+        <button class="carousel-btn next" aria-label="Next project">&#10095;</button>
+    </div>
+
+    <div class="carousel-dots" aria-label="Project carousel navigation"></div>
+</section>
+
+<section id="contact" class="overlay-section">
+
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+
+
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" placeholder="Write your message"></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+
+<script src="js/noise.js"></script>
+<script src="js/util.js"></script>
+<script src="js/pipeline.js"></script>
+<script src="JavaScript.js"></script>
+
+
+</body>
+</html>
